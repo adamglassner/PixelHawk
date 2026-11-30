@@ -567,7 +567,7 @@ public sealed class EditorView : UserControl
     {
         _layerList.Children.Clear();
         _layerRows.Clear();
-        foreach (var layer in Project.Layers.Reverse())
+        foreach (var layer in Enumerable.Reverse(Project.Layers))
         {
             var row = LayerRow(layer);
             _layerRows[layer] = row;

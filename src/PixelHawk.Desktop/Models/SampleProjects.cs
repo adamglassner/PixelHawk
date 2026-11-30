@@ -251,7 +251,7 @@ public static class SampleProjects
                 {
                     var ft = Text("AFTER DARK", 132, B("#FFFFFF", 0.92), FontWeights.Black);
                     dc.DrawText(ft, new Point(110, 120));
-                    dc.DrawText(Text("A city that never sleeps", 40, B("#C9D6FF", 0.9), FontWeights.SemiLight), new Point(116, 300));
+                    dc.DrawText(Text("A city that never sleeps", 40, B("#C9D6FF", 0.9), FontWeights.Light), new Point(116, 300));
                 },
             },
         ],
