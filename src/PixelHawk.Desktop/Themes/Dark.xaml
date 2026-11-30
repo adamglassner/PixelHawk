@@ -1,0 +1,56 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <!-- Dark palette (Hawkline, PixelHawk violet). Every key here must also exist in Light.xaml.
+         Brush.Workspace is the grey area around the image in the Editor; Brush.Panel the Editor's side panels;
+         Brush.Checker1/2 the checkerboard that shows through transparent pixels. -->
+    <SolidColorBrush x:Key="Brush.Bg" Color="#100D18" />
+    <SolidColorBrush x:Key="Brush.Surface" Color="#181424" />
+    <SolidColorBrush x:Key="Brush.SurfaceAlt" Color="#201B2F" />
+    <SolidColorBrush x:Key="Brush.Border" Color="#2D2640" />
+    <SolidColorBrush x:Key="Brush.Skeleton" Color="#262036" />
+    <SolidColorBrush x:Key="Brush.Track" Color="#272137" />
+    <SolidColorBrush x:Key="Brush.Text" Color="#ECE8F7" />
+    <SolidColorBrush x:Key="Brush.TextMuted" Color="#A39BBD" />
+    <SolidColorBrush x:Key="Brush.HoverOverlay" Color="#14FFFFFF" />
+    <SolidColorBrush x:Key="Brush.Sidebar" Color="#0A0712" />
+    <SolidColorBrush x:Key="Brush.SidebarText" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="Brush.SidebarMuted" Color="#A99FCA" />
+    <SolidColorBrush x:Key="Brush.SidebarHover" Color="#151024" />
+    <SolidColorBrush x:Key="Brush.SidebarSelected" Color="#221838" />
+    <SolidColorBrush x:Key="Brush.SidebarCard" Color="#151024" />
+    <SolidColorBrush x:Key="Brush.Hero" Color="#2E1B5C" />
+    <SolidColorBrush x:Key="Brush.HeroText" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="Brush.HeroMuted" Color="#D3C8F2" />
+    <SolidColorBrush x:Key="Brush.Accent" Color="#A98BFF" />
+    <SolidColorBrush x:Key="Brush.AccentText" Color="#170C33" />
+    <SolidColorBrush x:Key="Brush.AccentSoft" Color="#2A1F4A" />
+    <SolidColorBrush x:Key="Brush.Highlight" Color="#C9B3FF" />
+    <SolidColorBrush x:Key="Brush.Amber" Color="#F5B95A" />
+    <SolidColorBrush x:Key="Brush.Marker" Color="#6B5A1C" />
+    <SolidColorBrush x:Key="Brush.Warn" Color="#E9A24A" />
+    <SolidColorBrush x:Key="Brush.Danger" Color="#F07A4E" />
+    <SolidColorBrush x:Key="Brush.Positive" Color="#6FD3A0" />
+    <SolidColorBrush x:Key="Brush.ToastBg" Color="#ECE8F7" />
+    <SolidColorBrush x:Key="Brush.ToastText" Color="#100D18" />
+    <SolidColorBrush x:Key="Brush.Canvas" Color="#0C0A13" />
+    <SolidColorBrush x:Key="Brush.PageShadow" Color="#90000000" />
+    <SolidColorBrush x:Key="Brush.RowSelected" Color="#2A1F4A" />
+    <SolidColorBrush x:Key="Brush.GridLine" Color="#221C31" />
+    <SolidColorBrush x:Key="Brush.Sticky" Color="#E7C24E" />
+    <SolidColorBrush x:Key="Brush.Link" Color="#7AA7FF" />
+    <SolidColorBrush x:Key="Brush.BarMuted" Color="#3A3152" />
+    <SolidColorBrush x:Key="Brush.SelectionFill" Color="#33A98BFF" />
+    <SolidColorBrush x:Key="Brush.HeaderActive" Color="#33285A" />
+    <SolidColorBrush x:Key="Brush.Workspace" Color="#1C1A22" />
+    <SolidColorBrush x:Key="Brush.Panel" Color="#1A1723" />
+    <SolidColorBrush x:Key="Brush.PanelHeader" Color="#211D2C" />
+    <SolidColorBrush x:Key="Brush.ToolHover" Color="#2A2538" />
+    <SolidColorBrush x:Key="Brush.ToolSelected" Color="#7E5CF0" />
+    <SolidColorBrush x:Key="Brush.ToolSelectedText" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="Brush.Checker1" Color="#3A3744" />
+    <SolidColorBrush x:Key="Brush.Checker2" Color="#2E2C36" />
+    <SolidColorBrush x:Key="Brush.CanvasShadow" Color="#AA000000" />
+    <SolidColorBrush x:Key="Brush.Ruler" Color="#17151D" />
+    <SolidColorBrush x:Key="Brush.RulerText" Color="#8C86A0" />
+    <SolidColorBrush x:Key="Brush.Transparent" Color="Transparent" />
+</ResourceDictionary>
